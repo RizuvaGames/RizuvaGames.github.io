@@ -1,412 +1,131 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Rizu Apps - Independent mobile games and applications.">
-<meta name="theme-color" content="#101624">
-<title>Rizu Apps | Official Website</title>
-
-<style>
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #101624;
-    color: #f4f7ff;
-    line-height: 1.6;
-}
-
-.container {
-    max-width: 1100px;
-    margin: auto;
-    padding: 0 24px;
-}
-
-header {
-    background: #151e30;
-    border-bottom: 1px solid #303e55;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    padding: 18px 0;
-    gap: 16px;
-}
-
-.brand {
-    font-size: 24px;
-    font-weight: bold;
-    color: #74d1ff;
-    letter-spacing: 1px;
-}
-
-nav a {
-    color: #dce7f7;
-    text-decoration: none;
-    margin-left: 20px;
-}
-
-.hero {
-    padding: 80px 20px;
-    text-align: center;
-    background: radial-gradient(
-        ellipse at top,
-        #223b58,
-        #101624 75%
-    );
-}
-
-.eyebrow {
-    color: #74d1ff;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 3px;
-}
-
-h1 {
-    font-size: clamp(36px, 6vw, 64px);
-    line-height: 1.15;
-    margin: 20px 0;
-}
-
-h2 {
-    font-size: 28px;
-}
-
-p {
-    color: #b9c7dc;
-}
-
-.hero p {
-    font-size: 18px;
-}
-
-section {
-    padding: 30px 0;
-}
-
-.game-card {
-    background: #192538;
-    border: 1px solid #35455f;
-    border-radius: 22px;
-    padding: 30px;
-}
-
-.game-header {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-}
-
-.game-icon {
-    width: 125px;
-    height: 125px;
-    object-fit: contain;
-    border-radius: 22px;
-}
-
-.game-header h2 {
-    margin: 0;
-}
-
-.category {
-    color: #74d1ff;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin: 24px 0;
-}
-
-.button {
-    display: inline-block;
-    padding: 13px 22px;
-    border-radius: 10px;
-    background: #74d1ff;
-    color: #101624;
-    font-weight: bold;
-    text-decoration: none;
-    text-align: center;
-}
-
-.button:hover {
-    background: #a5e3ff;
-}
-
-.secondary {
-    background: transparent;
-    border: 1px solid #526784;
-    color: #e3edff;
-}
-
-.secondary:hover {
-    background: #283950;
-}
-
-.legal-links {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-    padding-top: 20px;
-    border-top: 1px solid #35455f;
-}
-
-.legal-links a {
-    color: #b1dfff;
-    padding: 12px;
-    border: 1px solid #40516b;
-    border-radius: 8px;
-    text-decoration: none;
-    text-align: center;
-}
-
-.coming-soon {
-    margin-top: 24px;
-    border: 1px dashed #43546c;
-    border-radius: 16px;
-    padding: 25px;
-    text-align: center;
-}
-
-.support {
-    border-top: 1px solid #35455f;
-    margin-top: 20px;
-}
-
-.support a {
-    color: #74d1ff;
-}
-
-footer {
-    text-align: center;
-    padding: 30px 20px;
-    border-top: 1px solid #35455f;
-    color: #a5b3c8;
-    font-size: 13px;
-}
-
-footer a {
-    color: #a5dfff;
-}
-
-a:focus-visible {
-    outline: 3px solid #74d1ff;
-    outline-offset: 4px;
-}
-
-@media (max-width: 600px) {
-    .container {
-        padding: 0 16px;
-    }
-
-    .hero {
-        padding: 48px 16px;
-    }
-
-    .game-card {
-        padding: 20px;
-    }
-
-    .game-header {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .legal-links {
-        grid-template-columns: 1fr;
-    }
-
-    .button {
-        width: 100%;
-    }
-
-    nav a {
-        margin-left: 8px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rizuva Games | Mobile Puzzle Games</title>
+  <meta name="description" content="Rizuva Games, formerly Rizu Apps, is the publisher brand behind Clear the Arrows: Tap Puzzle. Explore the Android game and find player support.">
+  <meta name="theme-color" content="#081429">
+  <link rel="canonical" href="https://rizuvagames.github.io/">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/brand/rg-mark-32.png">
+  <link rel="apple-touch-icon" href="./assets/brand/rg-touch-180.png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rizuva Games">
+  <meta property="og:title" content="Rizuva Games | Mobile Puzzle Games">
+  <meta property="og:description" content="Rizuva Games, formerly Rizu Apps, is the publisher brand behind Clear the Arrows: Tap Puzzle. Explore the Android game and find player support.">
+  <meta property="og:url" content="https://rizuvagames.github.io/">
+  <meta property="og:image" content="https://rizuvagames.github.io/assets/brand/rizuva-games-social.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rizuva Games publisher logo and Think. Play. Discover. tagline">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rizuva Games | Mobile Puzzle Games">
+  <meta name="twitter:description" content="Rizuva Games, formerly Rizu Apps, is the publisher brand behind Clear the Arrows: Tap Puzzle. Explore the Android game and find player support.">
+  <meta name="twitter:image" content="https://rizuvagames.github.io/assets/brand/rizuva-games-social.png">
+  <meta name="twitter:image:alt" content="Rizuva Games publisher logo and Think. Play. Discover. tagline">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Rizuva Games",
+  "alternateName": "Rizu Apps",
+  "url": "https://rizuvagames.github.io/",
+  "description": "Official site for the Rizuva Games mobile puzzle game brand."
+}</script>
 </head>
-
-<body>
-
-<header>
-    <div class="container">
-        <nav aria-label="Main navigation">
-            <div class="brand">RIZU APPS</div>
-            <div>
-                <a href="#home">Home</a>
-                <a href="#games">Games</a>
-                <a href="#support">Support</a>
-            </div>
-        </nav>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <a class="wordmark" href="#home" aria-label="Rizuva Games home">
+        <img src="./assets/brand/rg-mark-96.png" width="42" height="42" alt="">
+        <span>Rizuva <strong>Games</strong></span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#games">Our Games</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-</header>
+  </header>
 
-<main>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <h1 id="hero-title">Think. Play. <span>Discover.</span></h1>
+          <p>Mobile puzzle games built around simple rules and clever decisions. Start with <em>Clear the Arrows</em>.</p>
+          <a class="button button-primary" href="#games">Explore our games</a>
+        </div>
+        <figure class="publisher-art">
+          <img src="./assets/brand/rizuva-games-logo.png" srcset="./assets/brand/rizuva-games-logo-256.png 256w, ./assets/brand/rizuva-games-logo.png 512w" sizes="(max-width: 42rem) 84vw, (max-width: 52rem) 46vw, 428px" width="512" height="512" fetchpriority="high" alt="Rizuva Games blue-and-gold RG publisher logo">
+        </figure>
+      </div>
+    </section>
 
-<div class="hero" id="home">
-    <div class="eyebrow">
-        INDEPENDENT GAME DEVELOPMENT
+    <section class="wrap games section" id="games" aria-labelledby="games-title">
+      <h2 id="games-title">Our Games</h2>
+      <article class="game">
+        <div class="game-info">
+          <img class="game-icon" src="./assets/brand/clear-the-arrows-icon.png" srcset="./assets/brand/clear-the-arrows-icon-192.png 192w, ./assets/brand/clear-the-arrows-icon.png 512w" sizes="88px" width="88" height="88" loading="lazy" decoding="async" alt="Clear the Arrows colorful arrow game icon">
+          <h3>Clear the Arrows: Tap Puzzle</h3>
+          <p>Tap an arrow when its exit is clear. Every move can free another path. Find the right order across campaign puzzles, boss levels and Daily Challenges.</p>
+          <div class="game-links">
+            <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.tangleclear.app">View on Google Play</a>
+            <a class="text-link" href="./clear-the-arrows/">Game details</a>
+          </div>
+        </div>
+        <figure class="game-preview">
+          <picture><source type="image/webp" srcset="./clear-the-arrows/thumbnails/04-Discover-Unique-Shapes.webp"><img src="./clear-the-arrows/04-Discover-Unique-Shapes.png" width="1080" height="1920" loading="lazy" decoding="async" alt="Clear the Arrows campaign gameplay with a heart-shaped board made of interlocking arrows"></picture>
+          <figcaption>Campaign gameplay</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <h2 id="about-title">About Us</h2>
+        <p>Rizuva Games, formerly known as Rizu Apps, is the publishing brand of an independent mobile game developer. We make puzzle games you can learn in a few taps and return to when you want a tougher challenge.</p>
+      </div>
+    </section>
+
+    <section class="wrap section support" id="support" aria-labelledby="contact">
+      <h2 id="contact">Contact &amp; support</h2>
+      <div class="support-grid">
+        <div>
+          <h3>Contact</h3>
+          <p>For gameplay questions and help with your account.</p>
+          <a class="text-link" href="mailto:rizwanliaqat1@gmail.com">Email support</a>
+        </div>
+        <div>
+          <h3>Privacy Policy</h3>
+          <p>Read how Clear the Arrows handles player information.</p>
+          <a class="text-link" href="./clear-the-arrows/privacy.html">Read the Privacy Policy</a>
+        </div>
+        <div>
+          <h3>Account Deletion</h3>
+          <p>Find out how to request deletion of your game account and data.</p>
+          <a class="text-link" href="./clear-the-arrows/account-deletion.html">Account Deletion information</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-layout">
+      <a class="wordmark" href="#home" aria-label="Rizuva Games home">
+        <img src="./assets/brand/rg-mark-96.png" width="38" height="38" alt="">
+        <span>Rizuva <strong>Games</strong></span>
+      </a>
+      <nav aria-label="Footer navigation">
+        <a href="./clear-the-arrows/privacy.html">Privacy Policy</a>
+        <a href="./clear-the-arrows/terms-of-service.html">Terms of Service</a>
+        <a href="./clear-the-arrows/account-deletion.html">Account Deletion</a>
+        <a href="./app-ads.txt">Advertising authorization</a>
+      </nav>
     </div>
-
-    <h1>Small Games.<br>Big Challenges.</h1>
-
-    <p>
-        Discover mobile games designed to entertain,
-        challenge and inspire.
-    </p>
-
-    <a class="button" href="#games">
-        Explore Our Games
-    </a>
-</div>
-
-<div class="container">
-
-<section id="games">
-
-    <h2>Our Games</h2>
-
-    <article class="game-card">
-
-        <div class="game-header">
-
-            <img
-                class="game-icon"
-                src="clear-the-arrows/icon.png"
-                alt="Clear the Arrows game icon"
-                width="125"
-                height="125"
-            >
-
-            <div>
-                <div class="category">
-                    ANDROID &bull; PUZZLE
-                </div>
-
-                <h2>Clear the Arrows</h2>
-
-                <p>Tap Puzzle</p>
-
-                <p>
-                    Solve arrow puzzles, challenge your
-                    mind, complete levels and enjoy
-                    a satisfying puzzle experience.
-                </p>
-            </div>
-
-        </div>
-
-        <div class="buttons">
-
-            <a class="button"
-               href="https://play.google.com/store/apps/details?id=com.tangleclear.app">
-                View on Google Play
-            </a>
-
-            <a class="button secondary"
-               href="clear-the-arrows/index.html">
-                About the Game
-            </a>
-
-        </div>
-
-        <div class="legal-links">
-
-            <a href="clear-the-arrows/privacy.html">
-                Privacy Policy
-            </a>
-
-            <a href="clear-the-arrows/terms-of-service.html">
-                Terms of Service
-            </a>
-
-            <a href="clear-the-arrows/account-deletion.html">
-                Account Deletion
-            </a>
-
-        </div>
-
-    </article>
-
-    <div class="coming-soon">
-
-        <h2>More Games Coming Soon</h2>
-
-        <p>
-            New games and applications are
-            currently in development.
-        </p>
-
-    </div>
-
-</section>
-
-<section id="support" class="support">
-
-    <h2>Player Support</h2>
-
-    <p>
-        For game support, please refer to the
-        developer contact information available
-        on our Google Play listing.
-    </p>
-
-    <p>
-        For information about personal data,
-        privacy or account deletion, use the
-        dedicated links provided for your game.
-    </p>
-
-    <p>
-        <a href="clear-the-arrows/privacy.html">
-            Privacy Information
-        </a>
-        &nbsp; | &nbsp;
-        <a href="clear-the-arrows/account-deletion.html">
-            Account Deletion Request
-        </a>
-    </p>
-
-</section>
-
-</div>
-
-</main>
-
-<footer>
-
-    <strong>RIZU APPS</strong>
-
-    <p>Independent Mobile Games &amp; Applications</p>
-
-    <p>&copy; 2026 Rizu Apps. All rights reserved.</p>
-
-    <a href="app-ads.txt">Advertising Authorization</a>
-
-</footer>
-
+  </footer>
 </body>
 </html>
