@@ -51,7 +51,7 @@
       nav { gap: 10px 14px; }
       .button { display: block; width: 100%; }
     }
-  
+
     h3 { font-size: 17px; margin: 20px 0 8px; }
     .date { font-size: 14px; }
     .contents { padding-left: 22px; columns: 2; column-gap: 26px; }
@@ -101,7 +101,7 @@
       <a href="./account-deletion.html">Account Deletion</a></nav>
   </header>
   <main id="main-content">
-    <p class="date">Last updated: <time datetime="2026-11-26">November 26, 2026</time></p>
+    <p class="date">Last updated: <time datetime="2026-12-02">December 2, 2026</time></p>
     <section aria-labelledby="contents-title">
       <h2 id="contents-title">Contents</h2>
       <ol class="contents"><li><a href="#about">About this policy</a></li>
@@ -167,12 +167,16 @@
       <p>Versions of the Game that use Google AdMob may display banners, interstitial advertisements and optional rewarded videos. Rewarded videos may provide coins, extra lives or other in-game benefits when the relevant conditions are met. Reward history can be associated with saved game progress.</p>
 <p>When the Google Mobile Ads SDK is active, Google may collect and share network addresses (which may indicate general location), device and account-related identifiers including the Android advertising ID when available, app and advertisement interactions, and diagnostic or performance information. This information supports ad delivery, measurement, analytics and abuse prevention.</p>
 <p>Ad availability can depend on connectivity, consent, region, inventory and the app version. Advertising partners may process data according to their own policies. See <a href="https://policies.google.com/technologies/ads">Google Advertising Technologies</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for further information.</p>
+      <p>In versions where Unity advertising is enabled, Unity LevelPlay provides mediation and Unity Ads delivers and measures ads. Ads can include a bottom banner, ads between eligible levels and optional videos for Extra Life or Watch &amp; Earn. A successfully completed rewarded video can update a life or coin balance and create a game reward record. Closing a video does not by itself earn a reward.</p>
+      <p>When those Unity services run, they may process device and app identifiers, network information, ad interactions and SDK diagnostics for ad delivery, analytics, measurement, service operation and fraud prevention. Unity reports that both LevelPlay and Unity Ads collect and share approximate location. Unity Ads also reports collecting and sharing purchase history for advertising and analytics. In-game reward coins and stars are game records. The Android advertising ID may be used in versions that have access to it, subject to device settings and applicable privacy choices. Device and app identifiers may also be processed when the advertising ID is unavailable, subject to applicable requirements. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
     </section>
     <section id="consent">
       <h2>8. Advertising privacy and consent</h2>
       <p>Versions using Google AdMob may use Google's User Messaging Platform (UMP) to present privacy and consent messages where applicable. Where available, the in-game Ad Privacy Options control allows eligible players to revisit those choices.</p>
 <p>Declining personalized advertising does not necessarily remove all advertisements or all processing needed for security, delivery or measurement. Advertising may instead be limited or unavailable depending on the applicable settings and requirements.</p>
 <p>Depending on your Android version, device settings may allow you to reset or delete the advertising identifier and manage other advertising privacy preferences. You can also manage applicable preferences in your Google account. Contact us if you cannot access a privacy choice that should be available.</p>
+      <p>Versions using Usercentrics provide a consent interface and in-game <strong>Settings → Experience → Privacy Choices</strong>. Usercentrics may process consent choices and associated identifiers, timestamps, language or region settings, and technical information needed to provide and record those choices. Default advertising options are off. Refusing or withdrawing advertising consent disables the Unity ad route where it is offered. Withdrawal stops future use of that permission. It does not erase records already held by the Game or by providers. In older AdMob versions, the effect of a choice depends on the options presented in that version. See the <a href="https://usercentrics.com/privacy-policy/">Usercentrics Privacy Policy</a>.</p>
+      <p>Advertising consent is separate from choices for optional account services. You can play as a guest without consenting to advertising. Choosing to use Google Sign-In or Firebase cloud saves does not grant permission for advertising.</p>
     </section>
     <section id="purposes">
       <h2>9. How and why information is used</h2>
@@ -184,11 +188,13 @@
       <p>Information is processed by the developer and the services supporting the relevant features:</p><ul><li><strong>Google and Firebase:</strong> authentication, cloud storage and associated technical processing.</li><li><strong>Google AdMob and its advertising partners:</strong> advertising delivery, measurement and related purposes, in versions using these services.</li><li><strong>GitHub Pages:</strong> hosting this public website. The hosting service may handle visitor network and request information. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</li><li><strong>Email services:</strong> handling communications that you choose to send to the support address.</li></ul>
 <p>Supported public ranking information may be visible to other players as described in Section 6. Information may also be disclosed where required by law or reasonably necessary to protect accounts, users or the service.</p>
 <p>Advertising-related sharing is described above and is subject to applicable privacy choices and laws. We will update this policy if we introduce additional advertising providers or materially change how data is processed.</p>
+      <p>In versions using these services, Usercentrics helps collect and record consent, Unity LevelPlay mediates ads, and Unity Ads and its authorized partners deliver and measure ads. The Game does not pass a player's Firebase UID, email or Google credentials to Unity Ads or LevelPlay in those versions. Privacy requests about particular consent or advertising records may need to be handled by the provider that controls those records.</p>
     </section>
     <section id="security">
       <h2>11. Security and international processing</h2>
       <p>We use authenticated access, Firebase security rules and secure connections to help protect account-linked information. Access controls are intended to restrict access to private saved records to the appropriate account and authorized service operations. No security measure guarantees that information is completely secure.</p>
 <p>Our service providers may process information on infrastructure in countries other than your own. Applicable provider terms and legal safeguards govern those transfers where required. Local data may be accessible to a person with access to your unlocked device or backups.</p>
+      <p>The Cloud Firestore game-record database is located in Doha, Qatar (me-central1). Other services, including Firebase Authentication, consent management and advertising, may process data in other locations under the applicable provider terms.</p>
     </section>
     <section id="retention">
       <h2>12. Data retention</h2>
@@ -207,6 +213,7 @@
     <section id="children">
       <h2>14. Children and age-related privacy</h2>
       <p>The Game is intended for players aged 13 and older and is not specifically directed to children under 13. Applicable laws may set a higher minimum age or require parental permission for particular processing. Parents or guardians may contact us if they believe a younger user has supplied personal information or wish to request its removal.</p>
+      <p>For versions using the Unity ad route, the Game asks for an age range to make an advertising eligibility decision. It keeps only the result needed for that decision on the device and does not ask for a date of birth or send the age answer to an advertising provider. Players under 18 and players whose age is unknown are ineligible for Unity advertising. Players aged 13–17 can play the Game without Unity ads. Age eligibility alone does not enable ads.</p>
     </section>
     <section id="rights">
       <h2>15. Your choices and privacy rights</h2>
@@ -239,4 +246,3 @@
   </footer>
 </body>
 </html>
-
