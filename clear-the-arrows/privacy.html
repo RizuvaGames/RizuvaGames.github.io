@@ -101,7 +101,7 @@
       <a href="./account-deletion.html">Account Deletion</a></nav>
   </header>
   <main id="main-content">
-    <p class="date">Last updated: <time datetime="2026-12-02">December 2, 2026</time></p>
+    <p class="date">Last updated: <time datetime="2026-12-07">December 7, 2026</time></p>
     <section aria-labelledby="contents-title">
       <h2 id="contents-title">Contents</h2>
       <ol class="contents"><li><a href="#about">About this policy</a></li>
@@ -112,6 +112,7 @@
 <li><a href="#profiles">Profiles, photos and leaderboards</a></li>
 <li><a href="#ads">Advertising and rewarded videos</a></li>
 <li><a href="#consent">Advertising privacy and consent</a></li>
+<li><a href="#levelplay-diagnostics">Internal advertisement testing and diagnostic application</a></li>
 <li><a href="#purposes">How and why information is used</a></li>
 <li><a href="#sharing">Service providers and disclosure</a></li>
 <li><a href="#security">Security and international processing</a></li>
@@ -177,6 +178,15 @@
 <p>Depending on your Android version, device settings may allow you to reset or delete the advertising identifier and manage other advertising privacy preferences. You can also manage applicable preferences in your Google account. Contact us if you cannot access a privacy choice that should be available.</p>
       <p>Versions using Usercentrics provide a consent interface and in-game <strong>Settings → Experience → Privacy Choices</strong>. Usercentrics may process consent choices and associated identifiers, timestamps, language or region settings, and technical information needed to provide and record those choices. Default advertising options are off. Refusing or withdrawing advertising consent disables the Unity ad route where it is offered. Withdrawal stops future use of that permission. It does not erase records already held by the Game or by providers. In older AdMob versions, the effect of a choice depends on the options presented in that version. See the <a href="https://usercentrics.com/privacy-policy/">Usercentrics Privacy Policy</a>.</p>
       <p>Advertising consent is separate from choices for optional account services. You can play as a guest without consenting to advertising. Choosing to use Google Sign-In or Firebase cloud saves does not grant permission for advertising.</p>
+    </section>
+    <section id="levelplay-diagnostics">
+      <h2>8A. Internal advertisement testing and diagnostic application</h2>
+      <p>Rizuva Games operates a separate Android diagnostic application for authorized adult internal testers. Its Android package is <code>com.tangleclear.app.levelplay12c</code>. The diagnostic application is separate from the publicly distributed game.</p>
+      <p>The diagnostic application uses Usercentrics to present and record advertising privacy choices, Unity LevelPlay to mediate advertising, and Unity Ads to verify test advertisement delivery. We use these services to check SDK integration, consent handling and technical reliability through the <a href="https://docs.unity.com/en-us/grow/levelplay/sdk/android/integration-test-suite">official LevelPlay Integration Test Suite</a>. Diagnostic tests never award game coins, hints, extra lives, campaign progress or leaderboard points.</p>
+      <p>The diagnostic application requires fresh, explicit advertising consent before it enables test delivery. You can refuse or withdraw consent in <strong>Advertising Privacy Choices</strong>. If the Test Suite is open, return to the diagnostic screen first. Refusal or withdrawal prevents further advertisement testing. Usercentrics processes information needed to record your decision, including when you refuse or withdraw.</p>
+      <p>Providers may process network information such as your IP address, device and application information, consent records, test advertisement interactions, technical diagnostics and security signals. The diagnostic application omits Android's <code>AD_ID</code> permission and enables LevelPlay's device-ID opt-out. These controls limit advertising identifier use. Providers may still process technical identifiers needed for service operation, consent records or fraud prevention.</p>
+      <p>Providers may process data outside your country of residence, including outside the EU or EEA. Unity describes processing in the United States and across its operations, including ironSource in Israel. For transfers from the UK or EEA, Unity describes using adequacy decisions or standard contractual clauses where applicable. Usercentrics identifies EU hosting in its consent-management documentation and describes standard contractual clauses and additional safeguards for applicable transfers through Google Cloud. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a> and <a href="https://usercentrics.com/privacy-policy-cmp/">Usercentrics CMP Privacy Policy</a> for details.</p>
+      <p>The <a href="#rights">privacy rights</a> and <a href="#contact">privacy contact</a> in this policy also apply to the diagnostic application.</p>
     </section>
     <section id="purposes">
       <h2>9. How and why information is used</h2>
